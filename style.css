@@ -1,0 +1,148 @@
+:root {
+  --bg1: #f6d365;
+  --bg2: #fda085;
+  --accent: #ff6b81;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: 'Josefin Sans', Arial, sans-serif;
+  background: linear-gradient(135deg, var(--bg1), var(--bg2));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+}
+
+.card {
+  width: 100%;
+  max-width: 820px;
+  background: #fff9f9cc;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  padding: 36px;
+  position: relative;
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.badge {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), #ff9fb1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 700;
+  font-size: 28px;
+  box-shadow: 0 6px 18px rgba(255, 107, 129, 0.28);
+}
+
+h1 {
+  margin: 0;
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  color: #333;
+}
+
+.lead {
+  margin-top: 14px;
+  color: #5b5b5b;
+  line-height: 1.45;
+  font-size: 18px;
+}
+
+.message {
+  background: linear-gradient(90deg, rgba(255,245,247,0.9), rgba(255,250,240,0.9));
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,107,129,0.08);
+}
+
+.quote {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 8px 0;
+}
+
+.heartline {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #444;
+}
+
+.destaque {
+  font-weight: 700;
+  color: #ff6b81;
+}
+
+.footer {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sign {
+  font-family: 'Playfair Display', serif;
+  color: #7a5a6a;
+  font-size: 20px;
+}
+
+.ps {
+  text-align: right;
+  color: #8a6b72;
+  font-size: 14px;
+}
+
+.hearts {
+  position: absolute;
+  right: -40px;
+  top: -40px;
+  pointer-events: none;
+}
+
+.hearts i {
+  display: block;
+  width: 18px;
+  height: 18px;
+  background: var(--accent);
+  transform: rotate(-45deg);
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  margin: 6px;
+  animation: floater 6s linear infinite;
+  opacity: 0.95;
+}
+
+.hearts i::before, .hearts i::after {
+  content: '';
+  width: 18px;
+  height: 18px;
+  background: var(--accent);
+  position: absolute;
+  border-radius: 50%;
+}
+
+.hearts i::before { left: -9px; }
+.hearts i::after { top: -9px; }
+
+@keyframes floater {
+  0% { transform: translateY(0) rotate(-45deg) scale(0.9); opacity: 0; }
+  10% { opacity: 1; }
+  50% { transform: translateY(-140px) rotate(-45deg) scale(1); }
+  100% { transform: translateY(-320px) rotate(-45deg) scale(0.8); opacity: 0; }
+}
